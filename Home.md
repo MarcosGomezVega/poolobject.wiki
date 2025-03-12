@@ -1,1 +1,1 @@
-Welcome to the poolobject wiki!
+Marcos Gómez Vega mgv1017@alu.ubu.es
