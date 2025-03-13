@@ -10,3 +10,4 @@
 | Cobertura de codigo	         |No tiene         | 	     |		        |	        | 
 
 ** Añadir en la cabecera un enlace a un vídeo generado por el grupo de estudiantes donde se expliquen los valores de las medidas. En el vídeo deberían participar todos los integrantes del grupo. 
+![image](https://github.com/user-attachments/assets/c0d63a29-5f7c-49c2-9d54-748210dc3a7a)
