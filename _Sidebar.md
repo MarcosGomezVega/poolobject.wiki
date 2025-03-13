@@ -23,5 +23,5 @@
     * [Descripción de componentes](https://github.com/MarcosGomezVega/poolobject/wiki/PG04_Componentes)
     * [Entidades con defectos](https://github.com/MarcosGomezVega/poolobject/wiki/PG04_Entidades-con-defecto)
      * [Conclusiones](https://github.com/MarcosGomezVega/poolobject/wiki/PG_C04_Conclusiones)
-![image](https://github.com/user-attachments/assets/64270979-cc57-420d-bd54-473790c108e1)
+
 
