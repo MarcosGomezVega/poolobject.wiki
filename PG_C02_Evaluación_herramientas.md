@@ -1,12 +1,12 @@
 |                            | Codacy | Codebeat | Code Climate | SonarQube |
 |----------------------------|--------|----------|--------------|-----------|
-| Lenguaje soportado	         |        | 	     |		        |	        | 
-| Integración con repositorio	         |        | 	     |		        |	        | 
-| Configuración de reglas	         |        | 	     |		        |	        | 
-| Análisis de deuda técnica	         |        | 	     |		        |	        | 
-| Exportación de resultados	         |        | 	     |		        |	        | 
-| Número de Bugs encontrados	         |        | 	     |		        |	        | 
-| Cantidad de code smells	         |        | 	     |		        |	        | 
-| Cobertura de codigo	         |        | 	     |		        |	        | 
+| Lenguaje soportado	         | Java, Markdown, YAML       | 	     |		        |	        | 
+| Integración con repositorio	         |GitHub, Bitbucket, GitLab        | 	     |		        |	        | 
+| Configuración de reglas	         | Sí       | 	     |		        |	        | 
+| Análisis de deuda técnica	         |Sí        | 	     |		        |	        | 
+| Exportación de resultados	         | CSV / HTML / XML       | 	     |		        |	        | 
+| Número de Bugs encontrados	         | 2       | 	     |		        |	        | 
+| Cantidad de code smells	         |35         | 	     |		        |	        | 
+| Cobertura de codigo	         |No tiene         | 	     |		        |	        | 
 
 ** Añadir en la cabecera un enlace a un vídeo generado por el grupo de estudiantes donde se expliquen los valores de las medidas. En el vídeo deberían participar todos los integrantes del grupo. 
