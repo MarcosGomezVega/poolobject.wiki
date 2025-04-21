@@ -4,10 +4,7 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
-| Alumno1/Grupo1   | Componente 11                                        |              |
-| Alumno1/Grupo1   | Componente 12                                        |              |
-| Alumno1/Grupo1   | Componente 13                                        |              |
-| Alumno1/Grupo1   | Componente 14                                        |              |
+|Marcos Gómez Vega  | Componente 11                                        |              |
 |------------------|------------------------------------------------------|--------------|
 |                  | Suma total de TLLOC                                  |              |
 
