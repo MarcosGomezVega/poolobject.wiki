@@ -5,9 +5,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Nombre apellidos |    NA    |   NCL    |   NM    |   TLLOC   |
 |------------------|----------|----------|---------|-----------|
 |                  |          |          |         |           |
-|                  |          |          |         |           |
-|                  |          |          |         |           |
-|                  |          |          |         |           |
+
 
 ### Métricas de clases
 **Chidamber y Kemerer**
@@ -15,9 +13,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Nombre apellidos |   WMC   |   RFC   |   CBO   |   LCOM5 |   DIT   |    NOC  |  TLLOC   |
 |------------------|---------|---------|---------|---------|---------|---------|----------|
 |                  |         |         |         |         |         |         |          |
-|                  |         |         |         |         |         |         |          |
-|                  |         |         |         |         |         |         |          |
-|                  |         |         |         |         |         |         |          |
+
 
         
 
@@ -26,9 +22,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Nombre apellidos |    NA     |    NM     |    NOS    |    TLLOC   |
 |------------------|-----------|-----------|-----------|------------|
 |                  |           |           |           |            |
-|                  |           |           |           |            |
-|                  |           |           |           |            |
-|                  |           |           |           |            |
+
 
 
 
@@ -37,9 +31,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Nombre apellidos |   McCC   | TLLOC    |
 |------------------|----------|----------|
 |                  |          |          |
-|                  |          |          |
-|                  |          |          |
-|                  |          |          |
+
 
 
 
