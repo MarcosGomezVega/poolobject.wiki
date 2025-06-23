@@ -6,7 +6,7 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 |----------------------|------------------------------------------------------|--------------|
 | Marcos Gómez Vega    | [Jicofo](https://github.com/jitsi/jicofo) es el componente central de Jitsi que coordina las conferencias y sesiones WebRTC.                                     | 4.679        |
 |----------------------|------------------------------------------------------|--------------|
-|                      | Suma total de TLOC                                   | 4.679        |
+|                      | Suma total de TLOC                                   | 4.028      |
 
 
 
