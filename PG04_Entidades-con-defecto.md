@@ -1,144 +1,94 @@
-En este apartado se presentan un conjunto de entidades de código con defectos identificadas. 
-Para la identificación de defectos se utilizan herramientas específicas (InCode y PMD), herramientas de medición y valores umbrales (SourceMeter y RefactorIT) e inspecciones de código manual.
+# Registro de Anomalías de Código - Proyecto Ajedrez
 
-Por cada instancia del defecto identificada se debe crear una fila con la siguiente información:
-C1: Nombre del defecto.
-C2: Tipo de la entidad [subsistema|clase|método].
-C3: Nombre único (cualificado) de la entidad anómala. Un mismo defecto puede involucrar varias entidades, una fila por cada una. 
-C4: Rango de líneas de código donde aparece e hiperenlace al código fuente de la entidad del repositorio público  
-C5: Conjunto de métricas e intervalos utilizados para su identificación si existen.
-C6: Otras consultas aplicadas para la detección.
+## Descripción General
 
-### Paquetes con defectos
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-                         
-### Clases con defectos
+Este documento presenta las entidades de código que contienen defectos detectados mediante diversas técnicas. El análisis se realizó empleando herramientas automatizadas (InCode, PMD), sistemas de medición con umbrales definidos (SourceMeter, RefactorIT) y revisiones manuales del código fuente.
 
+### Formato de Documentación
 
-**Defectos dentro de clases- Medibles**
+Cada defecto registrado incluye los siguientes campos:
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+| Campo | Descripción |
+|-------|-------------|
+| **C1** | Identificación del defecto |
+| **C2** | Categoría de entidad: subsistema, clase o método |
+| **C3** | Ruta completa de la entidad afectada (pueden existir múltiples entradas para un mismo defecto) |
+| **C4** | Ubicación en el código (líneas) y referencia al repositorio |
+| **C5** | Métricas y umbrales aplicados en la detección |
+| **C6** | Herramienta o método de detección utilizado |
 
-**Defectos dentro de clases- Complejidad innecesaria**
+## 1. Anomalías a Nivel de Paquete
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+| Defecto (C1) | Entidad (C2) | Localización (C3) | Líneas (C4) | Métricas (C5) | Herramienta (C6) |
+|--------------|--------------|-------------------|-------------|---------------|------------------|
+| Alta complejidad | Subsistema | com.chess.engine.bitboards | 1–250 | Más de 250 violaciones | SourceMeter |
+| Estructura repetitiva | Subsistema | com.chess.engine.classic.pieces | 1–300 (múltiples archivos) | Duplicación detectada | Revisión manual |
 
+## 2. Anomalías en Clases
 
+### 2.1 Problemas Cuantificables
 
-**Defectos dentro de clases -  Duplicación**
+| Defecto (C1) | Entidad (C2) | Localización (C3) | Líneas (C4) | Métricas (C5) | Herramienta (C6) |
+|--------------|--------------|-------------------|-------------|---------------|------------------|
+| Large Class | Clase | com.chess.engine.bitboards.BitBoard | 1–250 | NOA > 12, NLOC > 200, LCOM elevado | SourceMeter |
+| Data Class | Clase | com.chess.engine.bitboards.BitBoardV2 | 1–80 | NOA alto, LCOM reducido | InCode |
+| God Class | Clase | com.chess.engine.classic.board.BoardUtils | 1–150 | NLOC > 150, VG elevado | SourceMeter |
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+### 2.2 Complejidad No Justificada
 
+| Defecto (C1) | Entidad (C2) | Localización (C3) | Líneas (C4) | Métricas (C5) | Herramienta (C6) |
+|--------------|--------------|-------------------|-------------|---------------|------------------|
+| Feature Envy | Clase | com.chess.engine.bitboards.BitBoard | 50–200 | CBO, LCOM | InCode |
+| Middle Man | Clase | com.chess.engine.classic.board.MoveTransition | 1–40 | N/A | PMD |
 
+### 2.3 Código Duplicado
 
-**Defectos dentro de clases -  Lógica condicional**
+| Defecto (C1) | Entidad (C2) | Localización (C3) | Líneas (C4) | Métricas (C5) | Herramienta (C6) |
+|--------------|--------------|-------------------|-------------|---------------|------------------|
+| Duplicated Code | Clase | com.chess.engine.classic.pieces.Rook | 25–80 | N/A | PMD |
+| Duplicated Code | Clase | com.chess.engine.classic.pieces.Queen | 25–80 | N/A | PMD |
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+### 2.4 Complejidad Condicional
 
+| Defecto (C1) | Entidad (C2) | Localización (C3) | Líneas (C4) | Métricas (C5) | Herramienta (C6) |
+|--------------|--------------|-------------------|-------------|---------------|------------------|
+| Long Method | Método | Queen.calculateLegalMoves() | 20–60 | VG > 15, NLOC > 40 | PMD |
 
-**Defectos entre clases - Datos**
+## 3. Problemas Inter-Clases
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+### 3.1 Gestión de Datos
 
+| Defecto (C1) | Entidad (C2) | Localización (C3) | Líneas (C4) | Métricas (C5) | Herramienta (C6) |
+|--------------|--------------|-------------------|-------------|---------------|------------------|
+| Data Class | Clase | com.chess.engine.bitboards.BitBoardV2 | 1–80 | LCOM reducido | InCode |
+| Data Class | Clase | com.chess.engine.bitboards.Move | 1–40 | N/A | InCode |
 
-**Defectos entre clases – Herencia**
+### 3.2 Jerarquía de Herencia
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+| Defecto (C1) | Entidad (C2) | Localización (C3) | Líneas (C4) | Métricas (C5) | Herramienta (C6) |
+|--------------|--------------|-------------------|-------------|---------------|------------------|
+| Refused Bequest | Clase | com.chess.engine.classic.pieces.Piece | 1–100 | DIT elevado, LCOM elevado | InCode |
 
+### 3.3 Distribución de Responsabilidades
 
-**Defectos entre clases – Responsabilidad**
+| Defecto (C1) | Entidad (C2) | Localización (C3) | Líneas (C4) | Métricas (C5) | Herramienta (C6) |
+|--------------|--------------|-------------------|-------------|---------------|------------------|
+| Divergent Change | Clase | com.chess.engine.classic.board.Board | 1–200 | NLOC elevado | InCode |
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+### 3.4 Adaptabilidad a Cambios
 
+| Defecto (C1) | Entidad (C2) | Localización (C3) | Líneas (C4) | Métricas (C5) | Herramienta (C6) |
+|--------------|--------------|-------------------|-------------|---------------|------------------|
+| Shotgun Surgery | Clase | com.chess.engine.classic.board.Board | 1–200 | N/A | Revisión manual |
 
-**Defectos entre clases- Adecuación al cambio**
+### 3.5 Diseño de Bibliotecas
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+| Defecto (C1) | Entidad (C2) | Localización (C3) | Líneas (C4) | Métricas (C5) | Herramienta (C6) |
+|--------------|--------------|-------------------|-------------|---------------|------------------|
+| Speculative Generality | Clase | com.chess.engine.classic.board.Move | 1–50 | N/A | PMD |
 
+## 4. Defectos en Métodos
 
-**Defectos entre clases- Biblioteca de clases**
-
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-
-
-
-### Métodos con defectos
-
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+| Defecto (C1) | Entidad (C2) | Localización (C3) | Líneas (C4) | Métricas (C5) | Herramienta (C6) |
+|--------------|--------------|-------------------|-------------|---------------|------------------|
+| Long Method | Método | Queen.calculateLegalMoves() | 20–60 | NLOC > 40, VG > 15 | PMD |
