@@ -1,15 +1,11 @@
+[Video de explicaciones de cada herramienta]()
+
 |                            | Codacy | Codebeat | Code Climate | SonarQube |
 |----------------------------|--------|----------|--------------|-----------|
-| Lenguaje soportado	         | Java, Markdown, YAML       | 	     |		        |	        | 
-| Integración con repositorio	         |GitHub, Bitbucket, GitLab        | 	     |		        |	        | 
-| Configuración de reglas	         | Sí       | 	     |		        |	        | 
-| Análisis de deuda técnica	         |Sí        | 	     |		        |	        | 
-| Exportación de resultados	         | CSV / HTML / XML       | 	     |		        |	        | 
-| Número de Bugs encontrados	         | 2       | 	     |		        |	        | 
-| Cantidad de code smells	         |35         | 	     |		        |	        | 
-| Cobertura de codigo	         |No tiene         | 	     |		        |	        | 
-
-** Añadir en la cabecera un enlace a un vídeo generado por el grupo de estudiantes donde se expliquen los valores de las medidas. En el vídeo deberían participar todos los integrantes del grupo. 
-
-Al intentar hacer el video, la pagina de codacy con github estaba temporalmente caída
-![image](https://github.com/user-attachments/assets/c0d63a29-5f7c-49c2-9d54-748210dc3a7a)
+| Lenguajes de programación soportados	         | [40](https://docs.codacy.com/getting-started/supported-languages-and-tools/)       | 	     |		        |	        | 
+| Características ofrecidas         |[4](https://docs.codacy.com/)       | 	     |		        |	        | 
+| Independencia de la Herramienta o Accesibilidad desde Servicio en la Nube	         | [Ámbos](https://docs.codacy.com/v4.0/related-tools/local-analysis/running-local-analysis/)       | 	     |		        |	        | 
+| Exportación de resultados	         | Falso     | 	     |		        |	        | 
+| Reglas de análisis         | [Verdadero](https://docs.codacy.com/repositories-configure/configuring-code-patterns/)      | 	     |		        |	        | 
+| Cantidad de métricas	         | [5](https://docs.codacy.com/faq/code-analysis/which-metrics-does-codacy-calculate/)         | 	     |		        |	        | 
+| Badges	         | [Verdadero](https://docs.codacy.com/getting-started/adding-a-codacy-badge/)      | 	     |		        |	        | 
