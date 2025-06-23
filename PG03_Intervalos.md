@@ -30,7 +30,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 | Nombre apellidos |   McCC   | TLLOC    |
 |------------------|----------|----------|
-|                  |          |          |
+|Marcos Gómez Vega | 1-1      |  1-8     |
 
 
 
