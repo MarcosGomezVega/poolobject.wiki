@@ -12,7 +12,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 | Nombre apellidos |   WMC   |   RFC   |   CBO   |   LCOM5 |   DIT   |    NOC  |  TLLOC   |
 |------------------|---------|---------|---------|---------|---------|---------|----------|
-|                  |         |         |         |         |         |         |          |
+|Marcos Gómez Vega | 4-94    |         |         | 0-75    | 1-2     | 0-0     | 9-51     |
 
 
         
@@ -21,7 +21,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 | Nombre apellidos |    NA     |    NM     |    NOS    |    TLLOC   |
 |------------------|-----------|-----------|-----------|------------|
-|                  |           |           |           |            |
+|Marcos Gómez Vega | 0-6       |  1-8      | 0-1       |  9-51      |
 
 
 
