@@ -4,7 +4,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 ### Métricas de paquetes
 | Nombre apellidos |    NA    |   NCL    |   NM    |   TLLOC   |
 |------------------|----------|----------|---------|-----------|
-|                  |          |          |         |           |
+| Marcos Gómez Vega| 0-13,5   | 0,75-3,75| 1,75-31 | 30-113,25 |
 
 
 ### Métricas de clases
