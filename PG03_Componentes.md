@@ -5,8 +5,9 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 | Nombre apellidos     | Descripción del componente/aplicación                | TLOC totales|
 |----------------------|------------------------------------------------------|--------------|
 | Marcos Gómez Vega    | [Jicofo](https://github.com/jitsi/jicofo) es el componente central de Jitsi que coordina las conferencias y sesiones WebRTC.                                     | 4.028      |
+| Mario Martinez Lafuente | [Bitcoin Wallet](https://github.com/bitcoin-wallet/bitcoin-wallet) una aplicación de código abierto para dispositivos Android que funciona como un nodo independiente de Bitcoin, sin requerir un backend centralizado. | 174.449 |
 |----------------------|------------------------------------------------------|--------------|
-|                      | Suma total de TLOC                                   | 4.028      |
+|                      | Suma total de TLOC                                   | 178.477      |
 
 
 
