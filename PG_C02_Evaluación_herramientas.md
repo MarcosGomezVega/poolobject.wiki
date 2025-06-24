@@ -3,10 +3,10 @@
 
 |                            | Codacy | Codebeat | Code Climate | SonarQube |
 |----------------------------|--------|----------|--------------|-----------|
-| Lenguajes de programación soportados	         | [40](https://docs.codacy.com/getting-started/supported-languages-and-tools/)       | 	     |		        |	        | 
-| Características ofrecidas         |[4](https://docs.codacy.com/)       | 	     |		        |	        | 
-| Independencia de la Herramienta o Accesibilidad desde Servicio en la Nube	         | [Ámbos](https://docs.codacy.com/v4.0/related-tools/local-analysis/running-local-analysis/)       | 	     |		        |	        | 
-| Exportación de resultados	         | Falso     | 	     |		        |	        | 
-| Reglas de análisis         | [Verdadero](https://docs.codacy.com/repositories-configure/configuring-code-patterns/)      | 	     |		        |	        | 
-| Cantidad de métricas	         | [5](https://docs.codacy.com/faq/code-analysis/which-metrics-does-codacy-calculate/)         | 	     |		        |	        | 
-| Badges	         | [Verdadero](https://docs.codacy.com/getting-started/adding-a-codacy-badge/)      | 	     |		        |	        | 
+| Lenguajes de programación soportados | [40](https://docs.codacy.com/getting-started/supported-languages-and-tools/) | [15](https://github.com/marketplace/codebeat) | [20+](https://docs.codeclimate.com/docs/supported-languages-for-maintainability) | [29](https://en.wikipedia.org/wiki/SonarQube) |
+| Características ofrecidas | [4](https://docs.codacy.com/) | 4 | 5 | 6 |
+| Independencia de la Herramienta o Accesibilidad desde Servicio en la Nube | [Ambos](https://docs.codacy.com/v4.0/related-tools/local-analysis/running-local-analysis/) | [Nube](https://codebeat.co/) | [Ambos](https://codeclimate.com/blog/code-climate-platform) | [Ambos](https://www.sonarsource.com/products/sonarqube/) |
+| Exportación de resultados | Falso | Verdadero | Verdadero | Verdadero |
+| Reglas de análisis | [Verdadero](https://docs.codacy.com/repositories-configure/configuring-code-patterns/) | [Verdadero](https://hub.codebeat.co/docs/how-is-codebeat-different) | [Verdadero](https://docs.codeclimate.com/docs/default-analysis-configuration) | Verdadero |
+| Cantidad de métricas | [5](https://docs.codacy.com/faq/code-analysis/which-metrics-does-codacy-calculate/) | 5 | [10](https://docs.codeclimate.com/docs/default-analysis-configuration) | [15+](https://docs.sonarsource.com/sonarqube-server/10.8/user-guide/code-metrics/metrics-definition/) |
+| Badges | [Verdadero](https://docs.codacy.com/getting-started/adding-a-codacy-badge/) | Verdadero | Verdadero | Verdadero |
